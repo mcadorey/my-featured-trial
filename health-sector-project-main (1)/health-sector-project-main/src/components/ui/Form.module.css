@@ -1,0 +1,38 @@
+.form {
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(18, 52, 90, 0.06);
+}
+
+.title {
+  color: #12345a;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.content {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .form {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 19px;
+  }
+}

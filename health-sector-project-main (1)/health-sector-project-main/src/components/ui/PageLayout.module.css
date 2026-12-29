@@ -1,0 +1,24 @@
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  min-height: 60vh;
+  box-sizing: border-box;
+}
+
+.narrow {
+  max-width: 750px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 30px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 24px 14px;
+  }
+}
